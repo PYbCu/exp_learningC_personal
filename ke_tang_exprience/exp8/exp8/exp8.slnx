@@ -3,8 +3,12 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="exp8.2/exp8.2.vcxproj" />
-  <Project Path="exp8.3/exp8.3.vcxproj" />
-  <Project Path="exp8.4/exp8.4.vcxproj" />
-  <Project Path="exp8/exp8.vcxproj" />
+  <Project Path="exp8.2/exp8.2.vcxproj" Id="86299329-16fa-4ff4-91fc-d58f4ff2e11e" />
+  <Project Path="exp8.3/exp8.3.vcxproj" Id="b1aebfbf-590e-4505-9a05-0138b8bd8c9a" />
+  <Project Path="exp8.4/exp8.4.vcxproj" Id="1fe731db-245c-4f37-8618-46600d2d899c" />
+  <Project Path="exp8.5/exp8.5.vcxproj" Id="f46b8bd7-ea67-45dc-9a9a-e4c8b88ced17" />
+  <Project Path="exp8.6/exp8.6.vcxproj" Id="730f915a-350c-40ad-93c0-a1650490ed35" />
+  <Project Path="exp8.7/exp8.7.vcxproj" Id="b9e73b11-50ee-453a-a538-7b502ab67cbf" />
+  <Project Path="exp8.8/exp8.8.vcxproj" Id="4256623d-cc47-4258-8f1e-2de2801c3743" />
+  <Project Path="exp8/exp8.vcxproj" Id="c0fbbe50-2163-4306-9f46-b0f2cf6041ea" />
 </Solution>
