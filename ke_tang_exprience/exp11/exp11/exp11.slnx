@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="exp11.2/exp11.2.vcxproj" Id="c063fd0c-3591-4c6e-ab81-6ec09b65b3d1" />
+  <Project Path="exp11.3/exp11.3.vcxproj" Id="118c61ff-8228-43a0-b9c8-5169373475d8" />
+  <Project Path="exp11.4/exp11.4.vcxproj" Id="0a0d65d2-ac86-44bc-a470-f7e84dd79a2a" />
+  <Project Path="exp11.5/exp11.5.vcxproj" Id="0d9ad397-b339-4902-b625-40c15ec6659c" />
+  <Project Path="exp11.6/exp11.6.vcxproj" Id="406cca6a-1223-4e53-86da-930643fd34dd" />
+  <Project Path="exp11/exp11.vcxproj" Id="faf72251-c27f-48fa-9f39-957a6179f14f" />
+</Solution>

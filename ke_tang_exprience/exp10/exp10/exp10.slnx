@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="D:/.MyLearning/VisualStudio2026/ke_tang_exprience/exp10/exp10/exp10.2/exp10.2.vcxproj" Id="b82f5b1c-cd4a-4508-8e92-71212bd8993d" />
+  <Project Path="D:/.MyLearning/VisualStudio2026/ke_tang_exprience/exp10/exp10/exp10/exp10.vcxproj" Id="a2933a96-488d-45c2-8ddb-13b88b6fbdb4" />
+  <Project Path="exp10.3/exp10.3.vcxproj" Id="107c108c-5741-4c35-a7e0-560588b1a38c" />
+  <Project Path="exp10.4/exp10.4.vcxproj" Id="049bfabc-9b4e-4e66-aaa9-16f8bb7c0dad" />
+  <Project Path="exp10.5/exp10.5.vcxproj" Id="17e7cd31-103d-4a4a-bf4d-f9199a43100f" />
+  <Project Path="exp10.6/exp10.6.vcxproj" Id="fb1754b8-5f0e-4f2b-94d0-2a3156c229a1" />
+</Solution>

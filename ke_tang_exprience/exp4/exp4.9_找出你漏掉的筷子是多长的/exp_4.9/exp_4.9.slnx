@@ -3,5 +3,7 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="exp_4.9/exp_4.9.vcxproj" Id="23019fe0-8dde-4403-a22e-477cf211c055" />
+  <Project Path="D:/.MyLearning/VisualStudio2026/ke_tang_exprience/exp4/exp4.9_找出你漏掉的筷子是多长的/exp_4.9/exp/exp.vcxproj" Id="cd86fad9-336a-4a05-a608-b7a29bcd605d" />
+  <Project Path="D:/.MyLearning/VisualStudio2026/ke_tang_exprience/exp4/exp4.9_找出你漏掉的筷子是多长的/exp_4.9/exp_4.9/exp_4.9.vcxproj" Id="23019fe0-8dde-4403-a22e-477cf211c055" />
+  <Project Path="D:/.MyLearning/VisualStudio2026/ke_tang_exprience/exp4/exp4.9_找出你漏掉的筷子是多长的/exp_4.9/exp‘/exp‘.vcxproj" Id="1f89c84a-ac34-462a-be38-7e9e2d5e027b" />
 </Solution>

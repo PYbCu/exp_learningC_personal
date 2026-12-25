@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="exp6.8_找到字符串中浮点数与整数/exp6.8_找到字符串中浮点数与整数.vcxproj" Id="6d24f695-48d9-41a1-ab07-893befc773ca" />
+</Solution>

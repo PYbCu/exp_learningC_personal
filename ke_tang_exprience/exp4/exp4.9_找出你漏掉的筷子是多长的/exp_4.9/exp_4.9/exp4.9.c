@@ -34,6 +34,7 @@ void main()
 	if (odd_count == 1&&count[lost_length]!=7&&is_invalid==1)
 		//出错筷子（count[i]也就是筷子长度是奇数）理论上有且只能有一个值，若多于1，则有不止一双筷子无法配对
 		//而count[lost_length]不为7，即同一筷子长度不能出现7次（以回应要求“不尽相同”）
+		//所有输入的筷子长度都合法
 	{
 		printf("漏掉的筷子长度为%d\n", lost_length);
 	}

@@ -26,3 +26,10 @@ void main()
 	for (i = 0;i < idx;i++)//下标（总）直接可以用来计数
 		printf("%c", str[i]);
 }
+
+void Function(char str[])
+{
+	if (str[0] == '\0' || str[1] == '\0')
+		return;
+
+}
